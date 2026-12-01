@@ -1,0 +1,201 @@
+{
+  "block": 64792893,
+  "chain_id": 8453,
+  "hook": "0x2eA1E1Cdced53281397ED8a7D768B97bBe6b2888",
+  "rows": [
+    {
+      "pair": "AERO/USDC",
+      "id": "0x92e2956836548476bf613bb12b80350f22d715075003ee261800e9484ad83e2c",
+      "pool": "0xF634058dC94e6BF8e828E27621320C423bC8B18E",
+      "factory": "0x8E6a9FCd1d638CC760Ffba397605Fe3355dE76D2",
+      "tokens": [
+        "0x3f5bF3EdAc59d650D8fDf9657a71F2f904A3a4Ee",
+        "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
+      ],
+      "symbols": [
+        "AERO",
+        "USDC"
+      ],
+      "decimals": [
+        18,
+        6
+      ],
+      "reserves": [
+        "28341721106315362745480926",
+        "11403510298320"
+      ],
+      "fee_bps": 31,
+      "quotes": [
+        {
+          "zeroForOne": true,
+          "amount": "28341721106315362745",
+          "output": "11367012",
+          "raw_output": "11368148"
+        },
+        {
+          "zeroForOne": true,
+          "amount": "283417211063153627454",
+          "output": "113669092",
+          "raw_output": "113680460"
+        },
+        {
+          "zeroForOne": true,
+          "amount": "2834172110631536274548",
+          "output": "1136588953",
+          "raw_output": "1136702623"
+        },
+        {
+          "zeroForOne": true,
+          "amount": "14170860553157681372740",
+          "output": "5680679766",
+          "raw_output": "5681247890"
+        },
+        {
+          "zeroForOne": true,
+          "amount": "56683442212630725490961",
+          "output": "22688808255",
+          "raw_output": "22691077362"
+        },
+        {
+          "zeroForOne": true,
+          "amount": "283417211063153627454809",
+          "output": "112548232673",
+          "raw_output": "112559488621"
+        },
+        {
+          "zeroForOne": false,
+          "amount": "11403510",
+          "output": "28251009671593179968",
+          "raw_output": "28253835055098689836"
+        },
+        {
+          "zeroForOne": false,
+          "amount": "114035102",
+          "output": "282507547121916116990",
+          "raw_output": "282535800701986315621"
+        },
+        {
+          "zeroForOne": false,
+          "amount": "1140351029",
+          "output": "2824822030373545676928",
+          "raw_output": "2825104540827628439771"
+        },
+        {
+          "zeroForOne": false,
+          "amount": "5701755149",
+          "output": "14118480837573902080272",
+          "raw_output": "14119892826856587739045"
+        },
+        {
+          "zeroForOne": false,
+          "amount": "22807020596",
+          "output": "56389643099525360671231",
+          "raw_output": "56395282627788139485179"
+        },
+        {
+          "zeroForOne": false,
+          "amount": "114035102983",
+          "output": "279721817053003484328857",
+          "raw_output": "279749792032206704999356"
+        }
+      ]
+    },
+    {
+      "pair": "WETH/VVV",
+      "id": "0x13962fc6b01d2894daacb9e6979fa50a97abf71a4b2fd4726e49085eae08597e",
+      "pool": "0xcFC7dC24e9D302976f0B1EFB90a4D9B22b54b2A5",
+      "factory": "0x8E6a9FCd1d638CC760Ffba397605Fe3355dE76D2",
+      "tokens": [
+        "0x4200000000000000000000000000000000000006",
+        "0xacfE6019Ed1A7Dc6f7B508C02d1b04ec88cC21bf"
+      ],
+      "symbols": [
+        "WETH",
+        "VVV"
+      ],
+      "decimals": [
+        18,
+        18
+      ],
+      "reserves": [
+        "2276851887683379329636",
+        "153503507895633614806063"
+      ],
+      "fee_bps": 30,
+      "quotes": [
+        {
+          "zeroForOne": true,
+          "amount": "2276851887683379",
+          "output": "153027540503751624",
+          "raw_output": "153042844788230447"
+        },
+        {
+          "zeroForOne": true,
+          "amount": "22768518876833793",
+          "output": "1530261674013205287",
+          "raw_output": "1530414715484753762"
+        },
+        {
+          "zeroForOne": true,
+          "amount": "227685188768337932",
+          "output": "15301243773216762207",
+          "raw_output": "15302774050621824389"
+        },
+        {
+          "zeroForOne": true,
+          "amount": "1138425943841689664",
+          "output": "76475723387995843728",
+          "raw_output": "76483371725168360564"
+        },
+        {
+          "zeroForOne": true,
+          "amount": "4553703775366758659",
+          "output": "305446326170035986871",
+          "raw_output": "305476873857421729043"
+        },
+        {
+          "zeroForOne": true,
+          "amount": "22768518876833793296",
+          "output": "1515170679051947278571",
+          "raw_output": "1515322211273074586029"
+        },
+        {
+          "zeroForOne": false,
+          "amount": "153503507895633614",
+          "output": "2269792066904436",
+          "raw_output": "2270019068811317"
+        },
+        {
+          "zeroForOne": false,
+          "amount": "1535035078956336148",
+          "output": "22697717002632755",
+          "raw_output": "22699987001332888"
+        },
+        {
+          "zeroForOne": false,
+          "amount": "15350350789563361480",
+          "output": "226956805395214813",
+          "raw_output": "226979503345549367"
+        },
+        {
+          "zeroForOne": false,
+          "amount": "76751753947816807403",
+          "output": "1134331700590819057",
+          "raw_output": "1134445145105329589"
+        },
+        {
+          "zeroForOne": false,
+          "amount": "307007015791267229612",
+          "output": "4530554733635385359",
+          "raw_output": "4531007834418827241"
+        },
+        {
+          "zeroForOne": false,
+          "amount": "1535035078956336148060",
+          "output": "22473878727953574450",
+          "raw_output": "22476126340587633213"
+        }
+      ]
+    }
+  ]
+}
